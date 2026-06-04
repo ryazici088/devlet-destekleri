@@ -1,0 +1,6 @@
+{
+  "name": "DestekBul",
+  "description": "Kullanıcıların kendilerine uygun devlet desteklerini, hibeleri, teşvikleri ve sosyal yardım programlarını bulmasını ve yapay zeka desteğiyle başvurmasını sağlayan akıllı platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
